@@ -1,7 +1,7 @@
 /* SEAIR International: Google Analytics 4 with consent + lead click tracking.
    Paste your Measurement ID below (looks like G-XXXXXXXXXX). Empty = tracking off. */
 (function(){
-  var GA_ID = 'GTM-5B9CD57J';
+  var GA_ID = 'G-LZD490W6SM';
   if(!GA_ID) return;
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
