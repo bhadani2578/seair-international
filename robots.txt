@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bhadani2578.github.io/seair-international/sitemap.xml
