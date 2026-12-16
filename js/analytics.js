@@ -1,7 +1,7 @@
 /* SEAIR International: Google Analytics 4 with consent + lead click tracking.
    Paste your Measurement ID below (looks like G-XXXXXXXXXX). Empty = tracking off. */
 (function(){
-  var GA_ID = '';
+  var GA_ID = 'GTM-5B9CD57J';
   if(!GA_ID) return;
   window.dataLayer = window.dataLayer || [];
   function gtag(){ dataLayer.push(arguments); }
@@ -10,7 +10,7 @@
   try { choice = localStorage.getItem(KEY); } catch(e) {}
   gtag('consent', 'default', { analytics_storage: choice === 'yes' ? 'granted' : 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
   var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID; document.head.appendChild(s);
-  gtag('js', new Date()); gtag('config', GA_ID);
+  gtag('js', new Date()); if(GA_ID.indexOf('G-') === 0) gtag('config', GA_ID);
 
   function lead(method){ gtag('event', 'generate_lead', { method: method, page_path: location.pathname }); }
   document.addEventListener('click', function(e){
