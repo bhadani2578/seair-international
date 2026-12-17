@@ -1,6 +1,6 @@
 .sitefoot{padding-top:clamp(36px,5vw,64px)!important;padding-bottom:0!important}
 .sitefoot{background:var(--sand);color:var(--ink);border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) max(5vw,16px) 0;font-size:15px}
-.sitefoot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px 40px;max-width:1240px;margin:0 auto;align-items:start}
+.sitefoot .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) minmax(0,.8fr) minmax(0,1.35fr);gap:32px 40px;max-width:1240px;margin:0 auto;align-items:start}
 .sitefoot h3{font:600 15px Outfit,system-ui,sans-serif;margin:0 0 14px;color:var(--ink)}
 .sitefoot ul{list-style:none;padding:0;margin:0;display:grid;gap:9px}
 .sitefoot a{color:var(--mute);text-decoration:none}
@@ -13,3 +13,5 @@
 .sitefoot .bottom{max-width:1240px;margin:36px auto 0;padding:18px 0 24px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;color:var(--mute);font-size:14px}
 @media(max-width:900px){.sitefoot .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.sitefoot .wrap{grid-template-columns:1fr}}
+.sitefoot li a{overflow-wrap:anywhere}
+.sitefoot .nowrap{white-space:nowrap}
