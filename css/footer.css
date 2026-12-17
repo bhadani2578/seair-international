@@ -1,3 +1,4 @@
+.sitefoot{padding-top:clamp(36px,5vw,64px)!important;padding-bottom:0!important}
 .sitefoot{background:var(--sand);color:var(--ink);border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) max(5vw,16px) 0;font-size:15px}
 .sitefoot .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(3,minmax(0,1fr));gap:32px 40px;max-width:1240px;margin:0 auto;align-items:start}
 .sitefoot h3{font:600 15px Outfit,system-ui,sans-serif;margin:0 0 14px;color:var(--ink)}
